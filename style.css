@@ -48,9 +48,9 @@ p {
 
 .learn-more-btn {
   background-color: hsl(0, 0%, 95%);
-  border-radius: 20px;
+  border-radius: 30px;
   border-color: transparent;
-  padding: 15px;
+  padding: 10px;
   padding-left: 25px;
   padding-right: 25px;
   margin-bottom: 10px;
