@@ -1,0 +1,70 @@
+.container {
+  background-color: hsl(0, 0%, 95%);
+  padding: 150px;
+  display: inline-flex;
+  justify-content: center;
+}
+
+h1 {
+  font-family: "Big Shoulders", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: hsl(0, 0%, 95%);
+}
+
+p {
+  font-family: "Lexend Deca", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+.items {
+  padding: 50px;
+  max-width: 180px;
+  min-width: 180px;
+}
+
+.box1 {
+  order: 1;
+  background-color: hsl(31, 77%, 52%);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.box2 {
+  order: 2;
+  background-color: hsl(184, 100%, 22%);
+}
+
+.box3 {
+  order: 3;
+  background-color: hsl(179, 100%, 13%);
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.learn-more-btn {
+  background-color: hsl(0, 0%, 95%);
+  border-radius: 20px;
+  border-color: transparent;
+  padding: 15px;
+  padding-left: 25px;
+  padding-right: 25px;
+  margin-bottom: 10px;
+  margin-top: 60px;
+}
+
+.box1 .learn-more-btn {
+  color: hsl(31, 77%, 52%);
+}
+
+.box2 .learn-more-btn {
+  color: hsl(184, 100%, 22%);
+}
+
+.box3 .learn-more-btn {
+  color: hsl(179, 100%, 13%);
+}
